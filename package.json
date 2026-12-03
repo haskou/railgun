@@ -41,7 +41,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "devDependencies": {
     "@haskou/eslint-config": "0.2.2",
